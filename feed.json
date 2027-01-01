@@ -1,0 +1,26 @@
+{
+	"version": "https://jsonfeed.org/version/1",
+	"title": "Jaelle Scheuerman",
+	"icon": "<no value>",
+	"home_page_url": "https://blog.drjaelle.com/",
+	"feed_url": "https://blog.drjaelle.com/feed.json",
+	"items": [
+		
+			{
+				"id": "http://jaelle.micro.blog/2027/01/01/happy-new-year-all-i.html",
+				
+				"content_html": "<p>Happy New Year, all! 🎆</p>\n<p>I have no predictions or resolutions for 2027, but I expect it will be an interesting year that moves too quickly.</p>\n",
+				"content_text": "Happy New Year, all! 🎆\n\nI have no predictions or resolutions for 2027, but I expect it will be an interesting year that moves too quickly.\n",
+				"date_published": "2027-01-01T06:33:55-06:00",
+				"url": "https://blog.drjaelle.com/2027/01/01/happy-new-year-all-i.html"
+			},
+			{
+				"id": "http://jaelle.micro.blog/2026/12/28/hello-world.html",
+				"title": "Hello World",
+				"content_html": "<p>👋 It&rsquo;s almost a new year, and new years are an excellent time to try new things and meet new people!</p>\n<p>As an introduction, I&rsquo;m a human-AI teaming researcher and self-described skeptical optimist. I recently heard about Micro.blog on the Intelligent Machines podcast and love the sound of it.</p>\n<p>I&rsquo;m hoping to meet others who are finding ways to use AI and other emerging technologies as helpful tools, along side a healthy dose of skepticism.</p>\n<p>Hope to meet some of you soon!</p>\n",
+				"content_text": "👋 It's almost a new year, and new years are an excellent time to try new things and meet new people!\n\nAs an introduction, I'm a human-AI teaming researcher and self-described skeptical optimist. I recently heard about Micro.blog on the Intelligent Machines podcast and love the sound of it.  \n\nI'm hoping to meet others who are finding ways to use AI and other emerging technologies as helpful tools, along side a healthy dose of skepticism.\n\nHope to meet some of you soon! \n",
+				"date_published": "2026-12-28T18:23:58-06:00",
+				"url": "https://blog.drjaelle.com/2026/12/28/hello-world.html"
+			}
+	]
+}
